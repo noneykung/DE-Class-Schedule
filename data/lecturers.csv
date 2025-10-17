@@ -1,0 +1,21 @@
+﻿LECT_ID,LECT_NAME,MAX_SLOTS_PER_DAY,MAX_SLOTS_PER_WEEK,AVAIL_MON_AM,AVAIL_MON_PM,AVAIL_TUE_AM,AVAIL_TUE_PM,AVAIL_WED_AM,AVAIL_WED_PM,AVAIL_THU_AM,AVAIL_THU_PM,AVAIL_FRI_AM,AVAIL_FRI_PM,AVAIL_SAT_AM,AVAIL_SAT_PM,
+L_01,Arm Nakornthab,2,7,0,1,1,1,1,0,1,1,0,1,0,0," EC101001  MICROECONOMICS I : CONSUMERS, PRODUCERS, AND MARKET PRICES (Year 1)"
+L_02,Chuleepawn Wongloucha,2,8,1,1,0,1,1,0,1,1,1,1,0,0, EC101002  Microeconomics II : Market Structures and Competitive Strategies (Year 1)
+L_03,Jakkrich Jearviriyaboonya,2,7,1,0,1,1,0,1,1,1,1,0,0,0, EC101004  MACROECONOMICS I: STRUCTURE OF ECONOMIC SYSTEM (Year 1)
+L_04,Jakrapun Suksawat,2,8,0,1,1,1,1,1,1,0,1,1,0,0, EC101008  STATISTICS FOR ECONOMIST (Year 1)
+L_05,Jongrak Hong-ngam,2,8,1,1,1,0,1,1,0,1,1,1,0,0, EC101013  Economics for daily life (Year 1)
+L_06,Krityanee Kittiphatphanit,2,8,1,1,0,1,1,1,1,1,0,1,0,0, EC101063  PRELIMINARY ECONOMICS FOR BUSINESS MANAGEMENT (Year 1)
+L_07,Kullapapruk Piewthongngam,2,8,1,0,1,1,1,1,1,0,1,1,0,0, EC102008  Statistics for Economist (Year 2)
+L_08,Ornanong Puarattana-arunkorn,2,8,1,1,1,0,1,1,0,1,1,1,0,0, EC102014  DEVELOPMENT ECONOMICS (Year 2)
+L_09,Pachara Chatawithee,2,7,0,1,1,1,0,1,1,1,1,0,0,0, EC102017  ECONOMICS OF FINANCIAL SYSTEM (Year 2)
+L_10,Phumsith Mahasuweerachai,2,8,1,0,1,1,1,0,1,1,1,1,0,0," EC111001  MICROECONOMICS I : CONSUMERS, PRODUCERS, AND MARKET PRICES (Year 1)"
+L_11,Prasert Vijitnopparat,2,8,0,1,1,1,1,1,1,0,1,1,0,0, EC111002  Microeconomics II : Market Structures and Competitive Strategies (Year 1)
+L_12,Siraprapa Bumrungkit,2,8,1,1,1,0,1,1,0,1,1,1,0,0, EC111008  STATISTICS FOR ECONOMIST (Year 1)
+L_13,Siwaporn Fongthong,2,8,1,1,0,1,1,1,1,1,0,1,0,0, EC111013  Economics for daily life (Year 1)
+L_14,Suthin Wianwiwat,2,8,1,1,1,1,0,1,1,1,1,0,0,0, EC112008  Statistics for Economist (Year 1)
+L_15,Tanyamat Srungboonmee,2,9,1,0,1,1,1,1,1,1,1,1,0,0, EC112013  Introduction of behavioral economics (Year 1)
+L_16,Teerawat Charoenrat,2,8,1,1,1,1,0,1,1,1,0,1,0,0, EC112014  DEVELOPMENT ECONOMICS (Year 2)
+L_17,Vilaiwan Thiangtong,2,8,1,1,1,0,1,1,1,0,1,1,0,0, EC112017  ECONOMICS OF FINANCIAL SYSTEM (Year 2)
+L_18,Voravee Saengavut,2,8,1,1,1,1,1,0,1,1,1,0,0,0, EC112020  Economics for a Greener Planet (Year 2)
+L_19,Worawan Chandoevwit,2,8,1,1,0,1,1,1,0,1,1,1,0,0, EC113011  RESEARCH METHODOLOGY IN ECONOMICS (Year 3)
+L_20,Special List,1,2,0,0,0,0,0,0,0,0,0,0,1,0," EC113019  Applied Data Analytics in Supply Chain and Logistics Management (Year 3, 4)"

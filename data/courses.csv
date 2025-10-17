@@ -1,0 +1,32 @@
+﻿COURS_ID,COURS_DETAIL,STUDENT,LECTURERS,INTERNET,PROJECTOR,DESK_TYPE
+C_01," EC101001  MICROECONOMICS I : CONSUMERS, PRODUCERS, AND MARKET PRICES (Year 1)",120,L_17,1,1,lab
+C_02, EC101002  Microeconomics II : Market Structures and Competitive Strategies (Year 1),120,L_13,1,1,lab
+C_03, EC101008  STATISTICS FOR ECONOMIST (Year 1),120,L_13,1,1,lecture
+C_04, EC101013  Economics for daily life (Year 1),120,L_16,1,1,lecture
+C_05, EC102008  Statistics for Economist (Year 2),120,L_13,1,1,lecture
+C_06, EC102014  DEVELOPMENT ECONOMICS (Year 2),115,L_12,1,1,lecture
+C_07, EC102017  ECONOMICS OF FINANCIAL SYSTEM (Year 2),115,L_17,1,1,lecture
+C_08," EC111001  MICROECONOMICS I : CONSUMERS, PRODUCERS, AND MARKET PRICES (Year 1)",65,L_17,1,1,lecture
+C_09, EC111002  Microeconomics II : Market Structures and Competitive Strategies (Year 1),65,L_13,1,1,lecture
+C_10, EC111008  STATISTICS FOR ECONOMIST (Year 1),65,L_09,1,1,lecture
+C_11, EC111013  Economics for daily life (Year 1),65,L_09,1,1,lecture
+C_12, EC112008  Statistics for Economist (Year 1),65,L_16,1,1,lecture
+C_13, EC112013  Introduction of behavioral economics (Year 1),65,L_10,1,1,lecture
+C_14, EC112014  DEVELOPMENT ECONOMICS (Year 2),65,L_12,1,1,lecture
+C_15, EC112017  ECONOMICS OF FINANCIAL SYSTEM (Year 2),65,L_17,1,1,lecture
+C_16, EC112020  Economics for a Greener Planet (Year 2),80,L_10,1,1,lecture
+C_17, EC113011  RESEARCH METHODOLOGY IN ECONOMICS (Year 3),120,L_11,1,1,lecture
+C_18," EC113019  Applied Data Analytics in Supply Chain and Logistics Management (Year 3, 4)",120,L_02,1,1,lab
+C_19," EC113020  SUPPLY CHAIN AND OPERATION (Year 3, 4)",120,L_02,1,1,lab
+C_20," EC113021  BUSINESS INTELLIGENCE SYSTEM (Year 3, 4)",120,L_09,1,1,lab
+C_21," EC113022  ECONOMICS OF WAGES AND EMPLOYMENT (Year 3, 4)",100,L_15,1,1,lecture
+C_22," EC113023  Economics of Employee Competency Management (Year 3, 4)",100,L_05,1,1,lecture
+C_23," EC113024  ECONOMICS OF HOUSEHOLD DECISIONS (Year 3, 4)",100,L_17,1,1,lecture
+C_24," EC113031  ECONOMICSOFENERGY MANAGEMENT (Year 3, 4)",70,L_14,1,1,lecture
+C_25," EC113032  Environmental Economics and Sustainability (Year 3, 4)",70,L_04,1,1,lecture
+C_26," EC113033  Natural Resources and Environmental Valuation (Year 3, 4)",70,L_10,1,1,lecture
+C_27," EC113034  ECONOMICS OF CORPORATE FINANCE (Year 3, 4)",120,L_14,1,1,lecture
+C_28," EC113035  ECONOMICS OF INVESTMENT (Year 3, 4)",120,L_20,1,1,lecture
+C_29," EC113036  ECONOMICS OF MONETARY THEORY AND POLICY (Year 3, 4)",120,L_03,1,1,lecture
+C_30," EC113051  Data Science for Economists (Year 3, 4)",50,L_01,1,1,lecture
+C_31, EC114018  SEMINAR IN APPLIED ECONOMICS (Year 4),120,L_11,1,1,lecture
